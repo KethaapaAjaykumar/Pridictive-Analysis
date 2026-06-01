@@ -1,0 +1,4 @@
+- Gather global order book information (e.g., active buy/sell orders) using various public exchange APIs.
+
+- Analyze market trends and correlations of other prominent cryptocurrencies (such as ETH, LTC, XRP, etc.).
+  Reference: Two Sigma Financial Modeling Competition Insights: http://blog.kaggle.com/2017/05/11/two-sigma-financial-modeling-code-competition-5th-place-winners-interview-team-best-fitting-bestfitting-zero-circlecircle/
